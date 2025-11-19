@@ -1,17 +1,39 @@
-# React + Vite
+🔹 Key Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Add New Tasks – Users can quickly add todos using an input field.
 
-Currently, two official plugins are available:
+Delete Tasks – Remove tasks from the list with a single click.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Mark Tasks as Completed – Toggle completion status for better tracking.
 
-## React Compiler
+Centralized Global State (Redux) – Todos are stored in a Redux store, making state predictable and easy to debug.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Redux Toolkit – Simplifies reducers, actions, and store configuration.
 
-## Expanding the ESLint configuration
+Persistent UI Updates – UI automatically updates whenever the Redux state changes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# ToDo" 
+Scalable Architecture – Follows clean folder and state-management structure.
+
+🔹 Tech Stack
+
+React.js – Component-based UI
+
+Redux / Redux Toolkit – State management
+
+JavaScript (ES6+)
+
+HTML5, CSS3
+
+Vite or CRA as build tool (depending on your setup)
+
+🔹 What This Project Demonstrates
+
+Understanding of global state management
+
+Usage of Redux slices, reducers, and actions
+
+Clean component architecture
+
+Handling user interactions and state updates
+
+Writing reusable and maintainable code
